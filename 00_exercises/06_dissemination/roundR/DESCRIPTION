@@ -1,0 +1,17 @@
+Package: roundR
+Type: Package
+Title: Round to the Nearest Integer with Ties Toward Positive Infinity
+Version: 0.1.0
+Authors@R: person("Badr", "El Jaouhari", email = "b.eljaouhari@uu.nl",
+    role = c("aut", "cre"))
+Description: Rounds numeric values to the nearest integer. When two
+    integers are equally close, the larger integer is selected.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Imports:
+    dplyr
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
